@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "answer",
+  "description": "Сообщение топика answers, ответ модели по одной вакансии",
+  "type": "object",
+  "properties": {
+    "vacancy_id": {"type": "integer", "description": "номер вакансии hh"},
+    "grade": {"type": "string", "enum": ["junior", "middle", "senior", "lead"], "description": "грейд специалиста"},
+    "work_format": {"type": "string", "enum": ["офис", "гибрид", "удалённо", "не указано"], "description": "формат работы"},
+    "model": {"type": "string", "description": "название модели"},
+    "answered_at": {"type": "string", "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\d$", "description": "время ответа, ISO 8601"}
+  },
+  "required": ["vacancy_id", "grade", "work_format", "model", "answered_at"],
+  "additionalProperties": false
+}
