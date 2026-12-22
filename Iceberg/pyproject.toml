@@ -1,0 +1,16 @@
+[project]
+name = "iceberg-lakehouse"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "boto3>=1.45.5",
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+    "lxml>=6.2.1",
+    "nbconvert>=7.18.0",
+    "optuna>=5.1.0",
+    "pandas>=3.1.2",
+    "pyiceberg[pyarrow,pyiceberg-core,sql-sqlite]>=0.12.0",
+    "pyspark>=4.0,<4.1",
+    "tqdm>=4.70.2",
+]
