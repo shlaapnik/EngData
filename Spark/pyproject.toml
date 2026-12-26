@@ -1,0 +1,12 @@
+[project]
+name = "spark-plan"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "nbconvert>=7.18.0",
+    "pandas>=3.1.2",
+    "playwright>=1.50",
+    "pyiceberg[pyarrow,sql-sqlite]>=0.12.0",
+    "pyspark>=4.0,<4.1",
+]
